@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito | Ónix</title>
+    <link rel="icon" type="image/png" href="img/Logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+        <div class="ambient-light light-1"></div>
+        <div class="ambient-light light-2"></div>
+        <div class="ambient-light light-3"></div>
+
+        <header class="header">
+            <nav class="navbar">
+                <div class="logo">ONIX COLLECTIONS</div>
+                <ul class="nav-links">
+                    <li><a href="/index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="/carrito.html" class="nav-link active">
+                        🛒 <span id="cart-count" class="cart-count">0</span>
+                    </a></li>
+                    <li><a href="/index.html#inventario" class="nav-link">Inventario</a></li>
+                    <li><a href="/Sobre_Nosotros.html" class="nav-link">Sobre Nosotros</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- HERO -->
+        <section id="carrito" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>ONIX <br> COLLECTIONS</h1>
+                <p class="hero-text">Perfumes árabes exclusivos, joyería elegante y accesorios cuidadosamente seleccionados para quienes buscan distinción.</p>
+                <div class="hero-buttons">
+                    <a href="#inicio" class="btn-primary">Comencemos</a>
+                    <a href="#inicio" class="btn-arrow">→</a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="customers">
+                    <img src="img/persona1.png" alt="">
+                    <img src="img/persona2.png" alt="">
+                    <img src="img/persona3.png" alt="">
+                    <img src="img/persona4.png" alt="">
+                </div>
+                <div class="card-content">
+                    <img src="img/hero-foto.png" alt="">
+                    <h3>Tu compra perfecta</h3>
+                    <p>Finaliza tu pedido</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- TÍTULO CARRITO -->
+        <section style="padding: 60px 10%; text-align: center;">
+            <h2>Mi Carrito</h2>
+        </section>
+
+        <!-- CARRITO PRINCIPAL -->
+        <main class="cart-page">
+            <section class="cart-container">
+                <!-- PRODUCTOS -->
+                <div class="cart-left">
+                    <div class="cart-heading">
+                        <h2>Productos seleccionados</h2>
+                        <div class="section-divider"></div>
+                    </div>
+                </div>
+
+                <!-- RESUMEN DEL PEDIDO -->
+                <div class="cart-right">
+
+                    <div class="coupon">
+                        <h3>Cupón de Descuento</h3>
+                        <div class="coupon-box">
+                            <input type="text" placeholder="Ingresa tu código">
+                            <button class="btn-outline">Aplicar</button>
+                        </div>
+                    </div>
+
+                    <div class="order">
+                        <h2>Resumen de tu pedido</h2>
+
+                        <div class="order-row">
+                            <span>Subtotal (1 artículo)</span>
+                            <span>$65.00</span>
+                        </div>
+                        <div class="order-row">
+                            <span>Envío</span>
+                            <span>$3.60</span>
+                        </div>
+                        <div class="order-row">
+                            <span>Propina</span>
+                            <span>$0.00</span>
+                        </div>
+                        <div class="order-row">
+                            <span>Servicio</span>
+                            <span>$1.50</span>
+                        </div>
+                        <div class="order-row">
+                            <span>Impuesto</span>
+                            <span>$0.50</span>
+                        </div>
+                        <div class="order-row total">
+                            <span>TOTAL</span>
+                            <span id="total-price">$70.60</span>
+                        </div>
+                        <button id="checkout-btn" class="btn-checkout">COMPRAR AHORA</button>
+                    </div>
+
+                </div>
+
+            </section>
+        </main>
+
+        <div class="section-divider"></div>
+
+        <!-- RECOMENDACIONES -->
+        <section class="recommended-section">
+            <div class="section-heading">
+                <h2>También te puede interesar</h2>
+                <p class="section-subtitle">Descubre más productos de nuestra colección</p>
+            </div>
+
+            <div class="perfume-carousel">
+                <button class="carousel-btn prev">❮</button>
+
+                <div class="carousel-track">
+
+                    <div class="perfume-card">
+                        <img src="img/yara-yellow.jpg" alt="Yara Yellow">
+                        <div class="card-info">
+                            <h4>Yara Yellow</h4>
+                            <span>$65.00</span>
+                            <button class="btn-outline">Agregar</button>
+                        </div>
+                    </div>
+
+                    <div class="perfume-card">
+                        <img src="img/yara-white.jpg" alt="Yara White">
+                        <div class="card-info">
+                            <h4>Yara White</h4>
+                            <span>$65.00</span>
+                            <button class="btn-outline">Agregar</button>
+                        </div>
+                    </div>
+
+                    <div class="perfume-card">
+                        <img src="img/yara-pink.jpg" alt="Yara Pink">
+                        <div class="card-info">
+                            <h4>Yara Pink</h4>
+                            <span>$65.00</span>
+                            <button class="btn-outline">Agregar</button>
+                        </div>
+                    </div>
+
+                    <div class="perfume-card">
+                        <img src="img/Lattafa Khamrah Unisex Perfume 100 Ml -aromatic Spicy Arabian Edp Fragrance.jpeg" alt="Khamrah">
+                        <div class="card-info">
+                            <h4>Khamrah</h4>
+                            <span>$65.00</span>
+                            <button class="btn-outline">Agregar</button>
+                        </div>
+                    </div>
+
+                    <div class="perfume-card">
+                        <img src="img/Noble Blush_Size_ 100ml_Price_ 39,000ngn.jpeg" alt="Noble Blush">
+                        <div class="card-info">
+                            <h4>Noble Blush</h4>
+                            <span>$65.00</span>
+                            <button class="btn-outline">Agregar</button>
+                        </div>
+                    </div>
+
+                    <div class="perfume-card">
+                        <img src="img/9PM REBEL _60,000.jpeg" alt="9PM Rebel">
+                        <div class="card-info">
+                            <h4>9PM Rebel</h4>
+                            <span>$65.00</span>
+                            <button class="btn-outline">Agregar</button>
+                        </div>
+                    </div>
+
+                    <div class="perfume-card">
+                        <img src="img/Available for purchase 🛍️.jpeg" alt="Fakhar">
+                        <div class="card-info">
+                            <h4>Fakhar</h4>
+                            <span>$65.00</span>
+                            <button class="btn-outline">Agregar</button>
+                        </div>
+                    </div>
+
+                    <div class="perfume-card">
+                        <img src="img/Lattafa His Confession – A Bold Tale of Passion & Power.jpeg" alt="His Confession">
+                        <div class="card-info">
+                            <h4>His Confession</h4>
+                            <span>$65.00</span>
+                            <button class="btn-outline">Agregar</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-btn next">❯</button>
+            </div>
+        </section>
+
+        <div class="section-divider section-divider-centered"></div>
+
+        <!-- BENEFICIOS -->
+        <section class="benefits-section">
+            <h2>¿Por qué comprar con nosotros?</h2>
+            
+            <div class="benefits">
+
+                <div class="benefit">
+                    <div class="benefit-icon">⌬</div>
+                    <div class="benefit-content">
+                        <h4>100% Original</h4>
+                        <p>Todos nuestros productos son auténticos y verificados.</p>
+                    </div>
+                </div>
+
+                <div class="benefit">
+                    <div class="benefit-icon">⌬</div>
+                    <div class="benefit-content">
+                        <h4>Envíos Seguros</h4>
+                        <p>Empaques especiales y seguros para tus compras.</p>
+                    </div>
+                </div>
+
+                <div class="benefit">
+                    <div class="benefit-icon">⌬</div>
+                    <div class="benefit-content">
+                        <h4>Gift Cards</h4>
+                        <p>Compra tarjetas de regalo para tus seres queridos.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">TikTok</a>
+            <a href="#">WhatsApp</a>
+        </footer>
+
+        <script src="/js/app.js"></script>
+    </body>
+</html>

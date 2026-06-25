@@ -1,0 +1,169 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ONIX COLLECTIONS</title>
+        <link rel="icon" type="image/png" href="img/Logo.png">
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="/css/style.css">
+    </head>
+    <body>
+        <div class="ambient-light light-1"></div>
+        <div class="ambient-light light-2"></div>
+        <div class="ambient-light light-3"></div>
+
+        <header class="header">
+            <nav class="navbar">
+                <div class="logo">ONIX COLLECTIONS</div>
+                <ul class="nav-links">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="/carrito.html" class="nav-link">
+                        🛒 <span id="cart-count" class="cart-count">0</span>
+                    </a></li>
+                    <li><a href="#inventario" class="nav-link">Inventario</a></li>
+                    <li><a href="/Sobre_Nosotros.html" class="nav-link">Sobre Nosotros</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- INICIO -->
+        <section id="inicio" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>ONIX <br> COLLECTIONS</h1>
+                <p class="hero-text">Perfumes árabes exclusivos, joyería elegante y accesorios cuidadosamente seleccionados para quienes buscan distinción.</p>
+                <div class="hero-buttons">
+                    <a href="#colecciones" class="btn-primary">Comencemos</a>
+                    <a href="#colecciones" class="btn-arrow">→</a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="customers">
+                    <img src="img/persona1.png" alt="">
+                    <img src="img/persona2.png" alt="">
+                    <img src="img/persona3.png" alt="">
+                    <img src="img/persona4.png" alt="">
+                </div>
+                <div class="card-content">
+                    <img src="img/hero-foto.png" alt="">
+                    <h3>Cuidado en cada detalle</h3>
+                    <p>Descubre nuestra colección</p>
+                </div>
+            </div>
+        </section>
+        <!-- COLECCIONES -->
+        <section id="colecciones" class="featured hidden">
+            <div><img src="img/yara-main.jpg" alt=""></div>
+            <div class="featured-content">
+                <h2>YARA COLLECTIONS</h2>
+                <p>Explora una colección exclusiva inspirada en la elegancia oriental.</p>
+                <button class="btn-outline">Leer más</button>
+            </div>
+            <div><img src="img/yara-side.jpg" alt=""></div>
+        </section>
+
+        <!-- INVENTARIO -->
+        <section id="inventario" class="collection hidden">
+            <div class="collection-info">
+                <p class="collection-subtitle">NUESTRA SELECCIÓN PREMIUM</p>
+                <h2>Nuestra Colección</h2>
+                <p>lore ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                <button class="btn-outline">Ver más</button>
+            </div>
+
+            <div class="products">
+                <div class="product-card yellow-card" data-id="1" data-name="Yara Yellow" data-brand="Lattafa" data-price="65.00" data-image="img/yara-yellow.jpg">
+                    <div class="perfume-stack">
+                        <img src="img/yara-yellow.jpg" class="main-product" alt="Yara Yellow">
+                    </div>
+                    <h3>Yara Yellow</h3>
+                    <button class="price-btn add-to-cart">$65.00</button>
+                </div>
+                <div class="product-card white-card" data-id="2" data-name="Yara White" data-brand="Lattafa" data-price="65.00" data-image="img/yara-white.jpg">
+                    <div class="perfume-stack">
+                        <img src="img/yara-white.jpg" class="main-product" alt="Yara White">
+                    </div>
+                    <h3>Yara White</h3>
+                    <button class="price-btn add-to-cart">$65.00</button>
+                </div>
+                <div class="product-card pink-card" data-id="3" data-name="Yara Pink" data-brand="Lattafa" data-price="65.00" data-image="img/yara-pink.jpg">
+                    <div class="perfume-stack">
+                        <img src="img/yara-pink.jpg" class="main-product" alt="Yara Pink">
+                    </div>
+                    <h3>Yara Pink</h3>
+                    <button class="price-btn add-to-cart">$45.00</button>
+                </div>
+            </div>
+        </section>
+        <!-- PERFUME HERO -->
+        <section class="perfume-hero">
+            <video class="perfume-hero-video" autoplay muted loop playsinline>
+                <source src="Video3D/YaraVideo.mp4" type="video/mp4">
+            </video>
+            <div class="perfume-hero-overlay"></div>
+            <div class="perfume-hero-content">
+                <div class="perfume-hero-left">
+                    <div class="perfume-image-card">
+                        <img src="img/yara-main.jpg" alt="Perfume árabe destacado">
+                    </div>
+                </div>
+                <div class="perfume-hero-right">
+                    <h2>Contamos con una gran variedad de perfumes árabes exclusivos</h2>
+                    <p>Descubre fragancias únicas inspiradas en la tradición oriental, con notas intensas de oud, ámbar y especias. Diseños elegantes y aromas duraderos para cada ocasión.</p>
+                    <div class="hero-cta">
+                        <a href="#inventario" class="btn-primary">Ir a la tienda</a>
+                        <a href="#colecciones" class="btn-secondary">Explorar colección</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- JOYAS -->
+        <section class="jewelry hidden">
+            <h2>Nuestra Selección de Joyas</h2>
+            <p>Elegancia para cada ocasión.</p>
+
+            <div class="categories">
+                <div class="category">
+                    <img src="img/collar.jpg" alt="Collares">
+                    <h3>Collares</h3>
+                    <button class="price-btn">Ir</button>
+                </div>
+
+                <div class="category">
+                    <img src="img/anillo.jpg" alt="Anillos">
+                    <h3>Anillos</h3>
+                    <button class="price-btn">Ir</button>
+                </div>
+
+                <div class="category">
+                    <img src="img/pulsera.jpg" alt="Pulseras">
+                    <h3>Pulseras</h3>
+                    <button class="price-btn">Ir</button>
+                </div>
+
+                <div class="category">
+                    <img src="img/pendientes.jpg" alt="Pendientes">
+                    <h3>Pendientes</h3>
+                    <button class="price-btn">Ir</button>
+                </div>
+            </div>
+        </section>
+        <!-- NOSOTROS -->
+        <section id="nosotros" class="about hidden">
+            <h2>ONIX COLLECTIONS</h2>
+            <p>ONIX COLLECTIONS nace con el propósito de ofrecer productos exclusivos que reflejen lujo, personalidad y elegancia.</p>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">TikTok</a>
+            <a href="#">WhatsApp</a>
+        </footer>
+
+        <script src="js/app.js"></script>
+    </body>
+</html>
