@@ -1,7 +1,8 @@
+/* ============================================================
+
+  ============================================================ */
 
 'use strict';
-
-/*----------------------------------------------------*/
 
 const sections = document.querySelectorAll("section");
 const navLinks = document.querySelectorAll(".nav-link");
@@ -87,10 +88,6 @@ window.addEventListener("load", () => {
     heroContent.style.transform = "translateY(0px)";
   }, 300);
 });
-
-
-/*----------------------------------------------------*/
-
 
 
 
@@ -198,7 +195,7 @@ const CATALOG = [
 ];
 
 /* ──────────────────────────────────────────────
-  CART MANAGER
+   CART MANAGER
    ────────────────────────────────────────────── */
 const Cart = (() => {
   const KEY = 'onix_cart';
@@ -206,11 +203,17 @@ const Cart = (() => {
   const get = () => JSON.parse(localStorage.getItem(KEY) || '[]');
   const save = (items) => localStorage.setItem(KEY, JSON.stringify(items));
 
-  const add = (productId) => {
-    const product = CATALOG.find(p => p.id === productId);
-    if (!product) return;
+  const add = (productInput) => {
+    let product = null;
+    if (typeof productInput === 'number') {
+      product = CATALOG.find(p => p.id === productInput);
+    } else if (productInput && typeof productInput === 'object') {
+      product = productInput;
+    }
+    if (!product || !product.id) return;
+
     const cart = get();
-    const existing = cart.find(i => i.id === productId);
+    const existing = cart.find(i => i.id === product.id);
     if (existing) {
       existing.qty += 1;
     } else {
@@ -594,16 +597,52 @@ function bindProductCards() {
     if (addBtn) {
       addBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        Cart.add(id);
-        // pulso visual en el ícono del carrito
+        Cart.add(product);
         document.querySelectorAll('#cart-count').forEach(el => {
-          el.parentElement.style.transform = 'scale(1.3)';
-          setTimeout(() => { el.parentElement.style.transform = 'scale(1)'; }, 250);
+          const parent = el.parentElement;
+          if (!parent) return;
+          parent.style.transform = 'scale(1.3)';
+          setTimeout(() => { parent.style.transform = 'scale(1)'; }, 250);
         });
       });
     }
 
     // Favorite heart
+    addFavHeart(card, product);
+  });
+
+  // Catalog page cards without a product ID
+  document.querySelectorAll('.catalogo .card').forEach(card => {
+    const title = card.querySelector('h3')?.textContent.trim();
+    if (!title) return;
+    const brand = card.querySelector('.marca')?.textContent.trim() || '';
+    const priceText = card.querySelector('.precio')?.textContent.trim() || '';
+    const price = parseFloat(priceText.replace(/[^\d.,]/g, '').replace(',', '.')) || 0;
+    const image = card.querySelector('img')?.getAttribute('src') || '';
+    const category = card.dataset.category || 'perfumes';
+    const product = {
+      id: `catalogo-${title.replace(/\s+/g, '-').toLowerCase()}-${brand.replace(/\s+/g, '-').toLowerCase()}`,
+      name: title,
+      brand,
+      price,
+      image,
+      category
+    };
+
+    const addBtn = card.querySelector('.precio-box button');
+    if (addBtn) {
+      addBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        Cart.add(product);
+        document.querySelectorAll('#cart-count').forEach(el => {
+          const parent = el.parentElement;
+          if (!parent) return;
+          parent.style.transform = 'scale(1.3)';
+          setTimeout(() => { parent.style.transform = 'scale(1)'; }, 250);
+        });
+      });
+    }
+
     addFavHeart(card, product);
   });
 
@@ -752,4 +791,33 @@ document.addEventListener('DOMContentLoaded', () => {
   } else {
     bindProductCards();
   }
+});
+
+
+document.addEventListener('DOMContentLoaded', function () {
+	const filterButtons = document.querySelectorAll('.filtros button');
+	const cards = document.querySelectorAll('.productos .card');
+
+	function applyFilter(filter) {
+		cards.forEach(card => {
+			const cat = card.dataset.category || '';
+			if (filter === 'todos' || cat === filter) {
+				card.style.display = '';
+			} else {
+				card.style.display = 'none';
+			}
+		});
+	}
+
+	filterButtons.forEach(btn => {
+		btn.addEventListener('click', () => {
+			const filter = btn.dataset.filter;
+			filterButtons.forEach(b => b.classList.remove('activo'));
+			btn.classList.add('activo');
+			applyFilter(filter);
+		});
+	});
+
+	// initialize (show all)
+	applyFilter('todos');
 });

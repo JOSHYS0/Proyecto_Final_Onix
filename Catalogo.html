@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo | Onix Collections</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body class="catalogo-page">
+    <div class="ambient-light light-1"></div>
+    <div class="ambient-light light-2"></div>
+    <div class="ambient-light light-3"></div>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">ONIX COLLECTIONS</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="carrito.html" class="nav-link">
+                    🛒 <span id="cart-count" class="cart-count">0</span>
+                </a></li>
+                <li><a href="Catalogo.html" class="nav-link active">Catalogo</a></li>
+                <li><a href="Sobre_Nosotros.html" class="nav-link">Sobre Nosotros</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+         <section id="inicio" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>ONIX <br> COLLECTIONS</h1>
+                <p class="hero-text">Perfumes árabes exclusivos, joyería elegante y accesorios cuidadosamente seleccionados para quienes buscan distinción.</p>
+                <div class="hero-buttons">
+                    <a href="#colecciones" class="btn-primary">Comencemos</a>
+                    <a href="#colecciones" class="btn-arrow">→</a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="customers">
+                    <img src="img/persona1.png" alt="">
+                    <img src="img/persona2.png" alt="">
+                    <img src="img/persona3.png" alt="">
+                    <img src="img/persona4.png" alt="">
+                </div>
+                <div class="card-content">
+                    <img src="img/hero-foto.png" alt="">
+                    <h3>Cuidado en cada detalle</h3>
+                    <p>Descubre nuestra colección</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogo" class="catalogo">
+
+            <div class="catalogo-header">
+                <h1>CATÁLOGO</h1>
+                <p>Descubre nuestra colección exclusiva de perfumes.</p>
+            </div>
+
+            <div class="filtros">
+
+                <button class="activo" data-filter="todos">Todos</button>
+        <button data-filter="mas-vendidos">Más vendidos</button>
+        <button data-filter="ofertas">Ofertas</button>
+        <button data-filter="marcas">Marcas</button>
+        <button data-filter="novedades">Novedades</button>
+
+            </div>
+
+            <div class="productos">
+        <article class="card" data-category="novedades">
+            <span class="badge nuevo">Nuevo</span>
+            <span class="favorito">♡</span>
+            <img src="img/Afnan9PM.webp" alt="Perfume 1" loading="lazy">
+            <div class="info">
+                <span class="marca">Afnan</span>
+                <h3>Afnan 9PM</h3>
+                <p>Perfume sofisticado con notas amaderadas y especiadas.</p>
+                <div class="precio-box">
+                    <span class="precio">$49.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 2 -->
+        <article class="card" data-category="ofertas">
+            <span class="badge oferta">Oferta</span>
+            <span class="favorito">♡</span>
+            <img src="img/AfnanTurathiBlue.webp" alt="Afnan Turathi Blue" loading="lazy">
+            <div class="info">
+                <span class="marca">Afnan</span>
+                <h3>Turathi Blue</h3>
+                <p>Aroma oriental con toques de almíbar y oud.Dulce y profundo.</p>
+                <div class="precio-box">
+                    <span class="precio">$59.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 3 -->
+        <article class="card" data-category="mas-vendidos">
+            <span class="favorito">♡</span>
+            <img src="img/AjmalAmberWood.avif" alt="Ajmal Amber Wood" loading="lazy">
+            <div class="info">
+                <span class="marca">Ajmal</span>
+                <h3>Amber Wood</h3>
+                <p>Fusión de ámbar rico con madera de cedro y especias cálidas.</p>
+                <div class="precio-box">
+                    <span class="precio">$54.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 4 -->
+        <article class="card" data-category="novedades">
+            <span class="badge nuevo">Nuevo</span>
+            <span class="favorito">♡</span>
+            <img src="img/AjmalEvokeGoldFM.jpeg" alt="Ajmal Evoke Gold FM" loading="lazy">
+            <div class="info">
+                <span class="marca">Ajmal</span>
+                <h3>Evoke Gold FM</h3>
+                <p>Aroma dorado con notas florales luxuosas y ámbar envolvente.</p>
+                <div class="precio-box">
+                    <span class="precio">$65.00</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 5 -->
+        <article class="card" data-category="marcas">
+            <span class="favorito">♡</span>
+            <img src="img/AlHaramainAmberOudGoldEdition.jpg" alt="Al Haramain Amber Oud Gold Edition" loading="lazy">
+            <div class="info">
+                <span class="marca">Al Haramain</span>
+                <h3>Amber Oud Gold</h3>
+                <p>Edición premium con oud puro, ámbar oscuro y resinas nobles.</p>
+                <div class="precio-box">
+                    <span class="precio">$89.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 6 -->
+        <article class="card" data-category="ofertas">
+            <span class="badge oferta">Oferta</span>
+            <span class="favorito">♡</span>
+            <img src="img/ArmafClubdeNuitIntenseMan.jpg" alt="Armaf Club de Nuit Intense Man" loading="lazy">
+            <div class="info">
+                <span class="marca">Armaf</span>
+                <h3>Club de Nuit Intense</h3>
+                <p>Aroma intenso y masculino con notas amaderadas y especiadas.</p>
+                <div class="precio-box">
+                    <span class="precio">$44.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 7 -->
+        <article class="card" data-category="novedades">
+            <span class="badge nuevo">Nuevo</span>
+            <span class="favorito">♡</span>
+            <img src="img/ArmafClubdeNuitWoman.webp" alt="Armaf Club de Nuit Woman" loading="lazy">
+            <div class="info">
+                <span class="marca">Armaf</span>
+                <h3>Club de Nuit Woman</h3>
+                <p>Fragancia femenina elegante con flores y almíbar. Seductora.</p>
+                <div class="precio-box">
+                    <span class="precio">$42.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 8 -->
+        <article class="card" data-category="mas-vendidos">
+            <span class="favorito">♡</span>
+            <img src="img/LattafaAnaAbiyedhRouge.jpg" alt="Lattafa Ana Abiyedh Rouge" loading="lazy">
+            <div class="info">
+                <span class="marca">Lattafa</span>
+                <h3>Ana Abiyedh Rouge</h3>
+                <p>Aroma rojo intenso con rosas y ámbar profundo. Romántico.</p>
+                <div class="precio-box">
+                    <span class="precio">$39.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 9 -->
+        <article class="card" data-category="ofertas">
+            <span class="badge oferta">Oferta</span>
+            <span class="favorito">♡</span>
+            <img src="img/LattafaAsad.webp" alt="Lattafa Asad" loading="lazy">
+            <div class="info">
+                <span class="marca">Lattafa</span>
+                <h3>Asad</h3>
+                <p>Perfume fuerte y sensual con oud y especias orientales.</p>
+                <div class="precio-box">
+                    <span class="precio">$35.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 10 -->
+        <article class="card" data-category="marcas">
+            <span class="favorito">♡</span>
+            <img src="img/LattafaFakharBlack.webp" alt="Lattafa Fakhar Black" loading="lazy">
+            <div class="info">
+                <span class="marca">Lattafa</span>
+                <h3>Fakhar Black</h3>
+                <p>Aroma negro sofisticado con tonos amaderados y oscuros.</p>
+                <div class="precio-box">
+                    <span class="precio">$38.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 11 -->
+        <article class="card" data-category="novedades">
+            <span class="badge nuevo">Nuevo</span>
+            <span class="favorito">♡</span>
+            <img src="img/LattafaKhamrah.webp" alt="Lattafa Khamrah" loading="lazy">
+            <div class="info">
+                <span class="marca">Lattafa</span>
+                <h3>Khamrah</h3>
+                <p>Fragancia cálida con notas de vino, ámbar y maderas nobles.</p>
+                <div class="precio-box">
+                    <span class="precio">$45.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 12 -->
+        <article class="card" data-category="ofertas">
+            <span class="badge oferta">Oferta</span>
+            <span class="favorito">♡</span>
+            <img src="img/LattafaYara.jpg" alt="Lattafa Yara" loading="lazy">
+            <div class="info">
+                <span class="marca">Lattafa</span>
+                <h3>Yara Original</h3>
+                <p>Bestseller con notas florales, vainilla y almíbar suave.</p>
+                <div class="precio-box">
+                    <span class="precio">$32.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 13 -->
+        <article class="card" data-category="mas-vendidos">
+            <span class="favorito">♡</span>
+            <img src="img/LattafaYaraCandy.webp" alt="Lattafa Yara Candy" loading="lazy">
+            <div class="info">
+                <span class="marca">Lattafa</span>
+                <h3>Yara Candy</h3>
+                <p>Versión dulce de Yara con notas de caramelo y flores.</p>
+                <div class="precio-box">
+                    <span class="precio">$34.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 14 -->
+        <article class="card" data-category="novedades">
+            <span class="badge nuevo">Nuevo</span>
+            <span class="favorito">♡</span>
+            <img src="img/LattafaYaraTous.jpg" alt="Lattafa Yara Tous" loading="lazy">
+            <div class="info">
+                <span class="marca">Lattafa</span>
+                <h3>Yara Tous</h3>
+                <p>Combinación sofisticada de Yara con notas florales y madera.</p>
+                <div class="precio-box">
+                    <span class="precio">$36.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 15 -->
+        <article class="card" data-category="marcas">
+            <span class="favorito">♡</span>
+            <img src="img/NaseemBakhoorRose.webp" alt="Naseem Bakhoor Rose" loading="lazy">
+            <div class="info">
+                <span class="marca">Naseem</span>
+                <h3>Bakhoor Rose</h3>
+                <p>Perfume de rosas nobles con toques de ámbar oriental.</p>
+                <div class="precio-box">
+                    <span class="precio">$52.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 16 -->
+        <article class="card" data-category="ofertas">
+            <span class="badge oferta">Oferta</span>
+            <span class="favorito">♡</span>
+            <img src="img/perfumenumerorh.webp" alt="Perfume Numero RH" loading="lazy">
+            <div class="info">
+                <span class="marca">Número RH</span>
+                <h3>Perfume Signature</h3>
+                <p>Aroma versátil y sofisticado para cualquier ocasión.</p>
+                <div class="precio-box">
+                    <span class="precio">$47.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 17 -->
+        <article class="card" data-category="mas-vendidos">
+            <span class="favorito">♡</span>
+            <img src="img/RasasiLaYuqawam.webp" alt="Rasasi La Yuqawam" loading="lazy">
+            <div class="info">
+                <span class="marca">Rasasi</span>
+                <h3>La Yuqawam</h3>
+                <p>Aroma oriental cálido con oud y especias aromáticas.</p>
+                <div class="precio-box">
+                    <span class="precio">$58.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 18 -->
+        <article class="card" data-category="novedades">
+            <span class="badge nuevo">Nuevo</span>
+            <span class="favorito">♡</span>
+            <img src="img/SwissArabianShaghafOud.webp" alt="Swiss Arabian Shaghaf Oud" loading="lazy">
+            <div class="info">
+                <span class="marca">Swiss Arabian</span>
+                <h3>Shaghaf Oud</h3>
+                <p>Perfume oud puro con notas florales y maderas exóticas.</p>
+                <div class="precio-box">
+                    <span class="precio">$68.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 19 -->
+        <article class="card" data-category="marcas">
+            <span class="favorito">♡</span>
+            <img src="img/YARAMOI.png" alt="Yara Moi" loading="lazy">
+            <div class="info">
+                <span class="marca">Yara</span>
+                <h3>Yara Moi</h3>
+                <p>Esencia personal y vibrante con flores y notas cítricas.</p>
+                <div class="precio-box">
+                    <span class="precio">$40.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- Tarjeta 20 -->
+        <article class="card" data-category="ofertas">
+            <span class="badge oferta">Oferta</span>
+            <span class="favorito">♡</span>
+            <img src="img/ZimayaSharafBlend.avif" alt="Zimaya Sharaf Blend" loading="lazy">
+            <div class="info">
+                <span class="marca">Zimaya</span>
+                <h3>Sharaf Blend</h3>
+                <p>Mezcla noble de oud, flores y ámbar. Prestigioso.</p>
+                <div class="precio-box">
+                    <span class="precio">$55.99</span>
+                    <button>+</button>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+        </section>
+
+        <section class="sobre-onix">
+
+            <div class="texto-onix">
+
+                <h2>ONIX <br> COLLECTIONS</h2>
+
+                <h3>Elegancia en cada fragancia</h3>
+
+                <p>
+                    En <strong>Onix Collections</strong> creemos que un perfume es más que una
+                    fragancia: es una forma de expresar tu personalidad. Descubre una
+                    selección exclusiva de perfumes originales con aromas únicos para
+                    cada ocasión y encuentra la esencia que mejor te representa.
+                </p>
+
+            </div>
+
+            <div class="imagen-onix">
+
+                <img src="img/imagenP.png" alt="Perfumes Onix Collections">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">TikTok</a>
+        <a href="#">WhatsApp</a>
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
